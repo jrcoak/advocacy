@@ -17,6 +17,7 @@ If ChatGPT can’t open the files, attach the [ZIP](https://github.com/jrcoak/ad
 - **At the start**, ChatGPT reviews your current Project Instructions and asks how much detail you want. Your answer applies immediately and carries into the final instructions. If it asks you to copy them into the chat, leave the original in place.
 - **While building the library**, it looks for approved revisions, visual preferences and recurring tasks. You decide which personal records to save, which outside sources to search and which extra skills to build.
 - **For IEPs**, ChatGPT proposes a review approach based on what matters to you. You decide what to change and whether to save a skill. The setup consults the [Autism Skills Suite](https://github.com/robcushard-nth/autism_skills_suite) once for ideas, subject to access. It does not install the suite or send it any family information.
+- **Once the library is ready**, you can invite a family member to view or edit the Space, share just one page, or skip sharing. ChatGPT can walk you through the steps or help send a confirmed invitation where supported.
 - **At the end**, ChatGPT combines your preferences and verified Space links into one block. Paste it into **Project settings → Instructions**, save it and reply **Saved**. Try a request in a fresh Project chat to check the result.
 
 ## What’s included

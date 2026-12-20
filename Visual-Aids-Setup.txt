@@ -26,7 +26,7 @@ If you can’t see the complete current text, tell me that. Ask once, “Could y
 
 I’ve moved the conversations about my son into this Project for setup. Review all accessible Project conversations and attachments in Step 2. This includes older and long conversations. I don’t need to identify each one. This permission covers the current Project for setup only. It does not authorize searching elsewhere or copying private records into a different location.
 
-Use the Space linked in this Project or my message. Ask for its link only if needed. If I have no Space, offer to create a private one when supported. Check my edit access and who can see it. Don't change permissions. If access is shared or uncertain, explain that before adding personal information and wait for my decision. If you can’t edit it here, prepare what you can and tell me what remains.
+Use the Space linked in this Project or my message. Ask for its link only if needed. If I have no Space, offer to create a private one when supported. Check my edit access and who can see it. Keep existing permissions unchanged during setup unless I explicitly confirm an invitation in Step 5. If access is shared or uncertain, explain that before adding personal information and wait for my decision. If you can’t edit it here, prepare what you can and tell me what remains.
 
 Keep the conversation short. Let me skip questions or return later. Offer these options separately, one at a time. Never require an outside search to proceed.
 
@@ -144,6 +144,24 @@ Create or update a short **Resource Guide** with direct Space links. Reuse exist
 - **Helpful References** — authorized documents and relevant links. Keep school records separate from artwork and out of native skills.
 
 Verify the links. The Space is now the editable home of these guides. Never schedule synchronization or check for future repository changes. No operational link in the Space should depend on GitHub. Retain public sources for checking current information.
+
+### Offer to share once the library is ready
+
+Ask once, here in the setup chat. Keep this question out of the permanent instructions.
+
+> Would you like to share this Space with anyone, like your husband or another caregiver? You can share the whole Space, choose just one page, or skip this for now.
+
+If I say no, skip, or don’t answer, leave access unchanged and continue. Never assume who to invite. If I say yes, ask one question at a time and skip anything I’ve already answered.
+
+1. **What to share.** Confirm the exact Space or page. Explain that a whole Space invitation includes its pages and files, including sensitive records kept there. A page invitation includes its child pages and uploaded files. Check what’s underneath before sharing. If the goal is only to use finished visual aids, offer a separate page containing just the approved resources. Sharing this content does not share my private chats or automatically grant access to linked Drive files.
+2. **How much access.** Offer the roles available here. View lets someone read. Edit lets them make changes. Make clear who already has access, including inherited access, where you can verify it.
+3. **How to invite.** Ask “Would you like me to walk you through it, or would you like me to invite them using their ChatGPT email address if I can?”
+
+If I want to do it myself, link me to the chosen Space or page. Guide me to open **Share**, enter the person’s ChatGPT email address, choose their access, check the selection and confirm. I don’t need to give you the email for this option.
+
+If I want you to help send the invitation, first check whether you can manage sharing here. If so, ask privately for the exact email, verify the recipient and current access, then show the recipient, item, included content and role together. Ask for explicit confirmation before inviting. An email alone is not permission to send. Never guess a match, broaden the audience, or record the email in a shared guide. Report the actual result, distinguishing pending from confirmed access. If you can’t send it, offer the manual steps. Do not resend an uncertain invitation.
+
+Continue to Step 6 even if sharing is deferred. Leave all other access unchanged.
 
 ## 6. Merge my permanent Project Instructions
 
